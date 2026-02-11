@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر أونلاين - أفضل المنتجات وأجودها</title>
+    <meta name="description" content="متجر أونلاين يقدم أفضل المنتجات بجودة عالية وأسعار مناسبة مع خدمة طلب مباشرة عبر واتساب.">
+    <meta name="keywords" content="متجر أونلاين, منتجات, شراء, خصومات, واتساب, عروض">
+    <meta name="author" content="متجري">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">متجري</div>
+            <ul class="nav-links">
+                <li><a href="#">الرئيسية</a></li>
+                <li><a href="#products">المنتجات</a></li>
+                <li><a href="#">من نحن</a></li>
+                <li><a href="#">اتصل بنا</a></li>
+            </ul>
+            <div class="menu-toggle">&#9776;</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>تسوق منتجاتنا المميزة بسهولة</h1>
+            <p>أفضل الأسعار وأجود المنتجات مع خدمة طلب مباشرة</p>
+            <a href="#products" class="btn">تسوق الآن</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1606813909215-2e1d6e94c8fa?crop=entropy&cs=tinysrgb&fit=max&w=600" alt="منتجات متجر" class="zoom-img">
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products" id="products">
+        <h2>منتجاتنا المميزة</h2>
+        <div class="products-container">
+            <!-- منتج 1 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1580910051072-4c4fce9baf56?crop=entropy&cs=tinysrgb&fit=max&w=400" alt="اسم المنتج 1" class="zoom-img">
+                <h3>اسم المنتج 1</h3>
+                <p>150 جنيه</p>
+                <button onclick="orderWhatsApp('اسم المنتج 1', 150)">اطلب الان</button>
+            </div>
+
+            <!-- منتج 2 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1612831662171-caa1e04b1e7d?crop=entropy&cs=tinysrgb&fit=max&w=400" alt="اسم المنتج 2" class="zoom-img">
+                <h3>اسم المنتج 2</h3>
+                <p>200 جنيه</p>
+                <button onclick="orderWhatsApp('اسم المنتج 2', 200)">اطلب الان</button>
+            </div>
+
+            <!-- منتج 3 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1598300059570-5c27c7e1cdb3?crop=entropy&cs=tinysrgb&fit=max&w=400" alt="اسم المنتج 3" class="zoom-img">
+                <h3>اسم المنتج 3</h3>
+                <p>180 جنيه</p>
+                <button onclick="orderWhatsApp('اسم المنتج 3', 180)">اطلب الان</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="special-offers">
+        <div class="offers-container">
+            <div class="offer-card">
+                <img src="https://images.unsplash.com/photo-1607746882042-944635dfopy&cs=tinysrgb&fit=max&w=600" alt="عرض خاص 1" class="zoom-img">
+                <div class="offer-content">
+                    <h3>خصم 20% على المنتجات الجديدة</h3>
+                    <p>اغتنم الفرصة واحصل على أفضل الأسعار</p>
+                    <a href="#products" class="btn">تسوق الآن</a>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <img src="https://images.unsplash.com/photo-1612831455544-4861849a7e0a?crop=entropy&cs=tinysrgb&fit=max&w=600" alt="عرض خاص 2" class="zoom-img">
+                <div class="offer-content">
+                    <h3>عرض نهاية الأسبوع</h3>
+                    <p>منتجات مختارة بأسعار لا تقارن</p>
+                    <a href="#products" class="btn">تسوق الآن</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>عن متجرنا</h3>
+                <p>نقدم أفضل المنتجات بأجود الخامات وبأفضل الأسعار، مع خدمة طلب مباشرة عبر واتساب.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="#">الرئيسية</a></li>
+                    <li><a href="#products">المنتجات</a></li>
+                    <li><a href="#">من نحن</a></li>
+                    <li><a href="#">اتصل بنا</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>تواصل معنا</h3>
+                <p>واتساب: <a href="https://wa.me/201234567890" target="_blank">+20 123 456 7890</a></p>
+                <p>البريد الإلكتروني: info@store.com</p>
+                <div class="social-icons">
+                    <a href="#" target="_blank">فيسبوك</a>
+                    <a href="#" target="_blank">إنستجرام</a>
+                    <a href="#" target="_blank">تويتر</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 جميع الحقوق محفوظة لمتجرنا</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script>
+        // القائمة المتنقلة للموبايل
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // وظيفة زر واتساب مع طلب العنوان
+        function orderWhatsApp(productName, price) {
+            const address = prompt("من فضلك أدخل عنوان التوصيل:");
+            if (!address || address.trim() === "") {
+                alert("يجب إدخال عنوان التوصيل لإكمال الطلب.");
+                return;
+            }
+            const phone = "201234567890"; // ضع رقمك هنا
+            const message = `مرحبًا! أريد طلب المنتج: ${productName} بسعر ${price} جنيه.\nعنوان التوصيل: ${address}`;
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            window.open(url, "_blank");
+        }
+
+        // تكبير الصور عند الضغط
+        const overlay = document.createElement('div');
+        overlay.classList.add('img-overlay');
+        document.body.appendChild(overlay);
+
+        document.querySelectorAll('.zoom-img').forEach(img => {
+            img.addEventListener('click', () => {
+                overlay.innerHTML = `<img src="${img.src}" alt="${img.alt}">`;
+                overlay.style.display = 'flex';
+            });
+        });
+
+        overlay.addEventListener('click', () => {
+            overlay.style.display = 'none';
+        });
+    </script>
+
+    <!-- Overlay CSS -->
+    <style>
+        .img-overlay {
+            position: fixed;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background: rgba(0,0,0,0.8);
+            display:none;
+            justify-content:center;
+            align-items:center;
+            z-index:1000;
+        }
+        .img-overlay img {
+            max-width:90%;
+            max-height:90%;
+            border-radius:10px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.5);
+            animation: zoomIn 0.3s ease;
+        }
+        @keyframes zoomIn {
+            from { transform: scale(0.7); opacity:0; }
+            to { transform: scale(1); opacity:1; }
+        }
+    </style>
+</body>
+</html>
